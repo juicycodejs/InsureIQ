@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f7fa;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+details {
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px 18px;
+    background: #fafafa;
+    transition: 0.3s;
+}
+
+details:hover {
+    border-color: #999;
+}
+
+summary {
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    color: #333;
+}
+
+.field-content {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #444;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.predict-btn {
+    background: #111;
+    color: white;
+}
+
+.predict-btn:hover {
+    background: #333;
+}
+
+.train-btn {
+    background: #e9ecef;
+    color: #111;
+}
+
+.train-btn:hover {
+    background: #dfe3e6;
+}
+
+.result {
+    margin-top: 30px;
+    padding: 18px;
+    border-radius: 10px;
+    background: #f1f8ff;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0d47a1;
+}
