@@ -111,10 +111,10 @@ async def predict(
 # RUN APP
 # =====================================================
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 10000))
+    port = int(os.environ.get("PORT", APP_PORT))
 
     uvicorn.run(
-        "main:app",
+        "app:app",
         host="0.0.0.0",
         port=port,
         reload=True
