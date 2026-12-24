@@ -206,7 +206,7 @@ Added `.dockerignore` to exclude:
 ## 🔟 CI/CD with GitHub Actions
 
 ### Continuous Integration
-On every push:
+When you start the workflow from the Actions tab (it does not run on push):
 - Build Docker image
 - Push image to AWS ECR
 
@@ -266,6 +266,6 @@ python app.py
 
 ### Deployment
 
-# After CI/CD setup, app runs automatically on EC2:
+# After a deploy, the app runs on EC2:
  http://<EC2_PUBLIC_IP>:5000
  
